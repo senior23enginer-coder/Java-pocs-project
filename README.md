@@ -62,3 +62,20 @@ Proyectos de ejemplo de POCs varios:
 - java8-function-methods-example: Java 8 tips: métodos default en la interfaz funcional Function: http://anotherdayanotherbug.wordpress.com/2016/06/21/java-8-tips-metodos-default-en-la-interfaz-funcional-function/
 
 - dropwizard-series-configuration-class: Dropwizard series: clase Configuration: http://anotherdayanotherbug.wordpress.com/2016/07/12/dropwizard-series-clase-configuration/
+
+## Ficha del proyecto
+
+Ejemplos Java independientes para practicar Spring Boot, jOOQ, integración, mapeo y pruebas.
+
+### Contenido
+
+- [springmvc-swagger-example](./springmvc-swagger-example), [lombok-example](./lombok-example), [springboot-series-actuator](./springboot-series-actuator), [integrationtests-maven-example](./integrationtests-maven-example), [jooq-example/pom.xml](./jooq-example/pom.xml), [orika-example/pom.xml](./orika-example/pom.xml), [future-example/pom.xml](./future-example/pom.xml), [lombok-example/pom.xml](./lombok-example/pom.xml), [dropwizard-example/pom.xml](./dropwizard-example/pom.xml).
+
+### Uso
+
+Revisa los archivos de entrada y las dependencias de cada carpeta antes de ejecutar el contenido.
+
+### Origen
+
+- [Repositorio de origen](https://github.com/mac2394q/Java-pocs-project)
+- Licencia de origen en [LICENSE](./LICENSE).
